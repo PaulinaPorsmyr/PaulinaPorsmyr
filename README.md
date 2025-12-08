@@ -5,6 +5,7 @@ Full-Stack .NET Developer in training | Passionate about **backend development**
 🌍 I'm based in Stockholm  
 ✉️ Contact me at paulina.porsmyr@gmail.com  
 🧠 Currently learning **C#, .NET, API development, databases, frontend basics, and agile workflows**  
+
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="30" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" width="30" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlserver/sqlserver-original.svg" width="30" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlserver/sqlserver-original.svg" width="30" />

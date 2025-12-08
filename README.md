@@ -27,8 +27,8 @@ C# · .NET · .NET MAUI · SQL · Entity Framework · HTML5 · CSS3 · JavaScrip
 
 ---
 
-## 📫 Socials
-[GitHub](https://github.com/yourusername) · [LinkedIn](https://www.linkedin.com/in/yourprofile/)  
+## 📫 LinkedIn
+· [LinkedIn](https://www.linkedin.com/in/paulina-porsmyr-86b3768b/))  
 
 
 ---

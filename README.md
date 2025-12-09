@@ -27,7 +27,6 @@ Full-Stack .NET Developer in training | Passionate about **backend development**
 
 ## 🛠️ Languages & Tools
 C# · .NET · .NET MAUI · SQL · Entity Framework · HTML5 · CSS3 · JavaScript · Git · GitHub · Visual Studio · VS Code  
-## 🛠️ Languages & Tools
 
 ---
 

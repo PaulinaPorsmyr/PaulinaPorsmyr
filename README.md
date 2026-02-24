@@ -1,6 +1,6 @@
 # Hi, I'm Paulina!
 
-Full-Stack .NET Developer in training | Passionate about **backend development** and newly interested in exploring **.NET MAUI** for cross-platform apps  
+Full-Stack .NET Developer in training | Passionate about **backend development**. 
 
 🌍 I'm based in Stockholm  
 ✉️ Contact me at paulina.porsmyr@gmail.com  

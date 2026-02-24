@@ -20,7 +20,7 @@ Full-Stack .NET Developer in training | Passionate about **backend development**
 
 ## 🌱 Currently Learning
 - Backend systems, clean API design, and database-driven applications  
-- Cross-platform app development with .NET MAUI  
+- Cross-platform app development 
 - Full-stack workflow: frontend, backend, and database integration  
 
 ---
